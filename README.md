@@ -3,7 +3,7 @@
 ## **About Me**
 
 - I’m a Electronics and Telecommunication undergraduate at IET, DAVV Indore.
-- Currently working on **Appwrite + Drupal Integration** as part of **Google Summer of Code 2025**.
+- I worked on **Appwrite + Drupal Integration** as part of **Google Summer of Code 2025**.
 - I’m focused on **Full Stack Web Development**, **System Design**, and **AI Productivity Tools**.
 - I build modular, scalable solutions with clean architecture and developer-first UX.
 
