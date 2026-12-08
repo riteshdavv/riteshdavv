@@ -71,20 +71,4 @@ The project aimed to develop a robust, secure, and extensible Drupal module that
 
 ---
 
-## 🏆 Achievements  
-
-- **🏅 2nd Runner Up** of Hackvento, an inter-college based hackathon organized by Invento, IET DAVV.
-- **🔥 Winner** of Science Exhibition organized in **IIT, Delhi**
-
----
-
-## 🎯 Goals for 2024  
-
-☑️ Deepen expertise in **AI/ML**, focusing on model optimization and real-world applications  
-☑️ Contribute to **impactful open-source AI projects** and research initiatives  
-☑️ Build **scalable AI-powered full-stack applications**  
-☑️ Gain proficiency in **cloud-native architectures for AI deployment**  
-
----
-
 ⭐ **Thanks for stopping by! Feel free to connect with me or explore my repositories.** 🚀
