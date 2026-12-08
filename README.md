@@ -1,5 +1,4 @@
-# 🚀 Ritesh Singh | GSoC'25 Contributor 
-### Full Stack Developer | GSoC'25 Contributor at Drupal | Open Source Enthusiast
+# 🚀 Ritesh Singh | GSoC'25 Contributor
 
 ---
 ## 🪁 **About Me**
