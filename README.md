@@ -1,7 +1,6 @@
-# 🚀 Ritesh Singh | GSoC'25 Contributor
+# Ritesh Singh | GSoC'25 Contributor
 
----
-## 🪁 **About Me**
+## **About Me**
 
 - I’m a Electronics and Telecommunication undergraduate at IET, DAVV Indore.
 - Currently working on **Appwrite + Drupal Integration** as part of **Google Summer of Code 2025**.
@@ -16,7 +15,7 @@ I actively engage in
 
 ---
 
-## 🛠 Tech Stack & Expertise  
+## Tech Stack & Expertise  
 
 - **Programming Languages:** JavaScript, TypeScript, Java, Python, C++
 - **Frontend:** React.js, Next.js, Tailwind CSS 
@@ -25,11 +24,28 @@ I actively engage in
 - **AI/ML:** TensorFlow, NumPy
 - **Version Control & Tools:** Git, GitHub, Vercel
 
-📌 Currently exploring advanced AI/ML concepts, including deep learning architectures, model optimization, and deploying scalable AI-driven applications.
+Currently exploring advanced AI/ML concepts, including deep learning architectures, model optimization, and deploying scalable AI-driven applications.
 
 ---
 
-## 📫 Let’s Connect
+## Projects  
+
+### 🏆 Google Summer of Code (GSOC) 2025, Drupal Association  
+#### Appwrite Integration Module - Secure BaaS Integration for Modern Web Workflows
+
+The project aimed to develop a robust, secure, and extensible Drupal module that integrates with Appwrite, **an open-source backend-as-a-service (BaaS)**. By bridging these platforms, the module will empower developers to build dynamic, serverless applications while leveraging Drupal’s powerful CMS capabilities.
+
+**Features & Goals:**  
+- Enabled **seamless login for over 100 users** by implementing secure **OAuth 2.0 authentication** between Appwrite and Drupal, integrating **GitHub and Google** flows to simplify cross-platform onboarding.
+- Improved **media management efficiency by 40%** by integrating **Appwrite’s storage bucket API** with Drupal’s media system, allowing **real-time upload, retrieval**, and scoped access control of user-generated files.
+- Reduced **data retrieval latency by 50%** by connecting **Appwrite’s document database** with Drupal, enabling **efficient storage and querying of structured content** and improving developer productivity.
+
+[GitHub Repo](https://github.com/riteshdavv/drupal-appwrite) | [Project Details](https://summerofcode.withgoogle.com/programs/2025/projects/5QrB2MPf)
+
+
+---
+
+## Let’s Connect
 
 <a href="https://linkedin.com/in/riteshdavv/"><img alt="LinkedIn" src="https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=linkedin&logoColor=white"></a>
 <a href="https://github.com/riteshdavv"><img alt="GitHub" src="https://img.shields.io/badge/-GitHub-black?style=flat-square&logo=github&logoColor=white"></a>
@@ -37,37 +53,4 @@ I actively engage in
 
 ---
 
-## 🚀 Projects  
-
-### 🏆 Google Summer of Code (GSOC) 2025, Drupal Association  
-#### Appwrite Integration Module - Secure BaaS Integration for Modern Web Workflows
-
-The project aimed to develop a robust, secure, and extensible Drupal module that integrates with Appwrite, **an open-source backend-as-a-service (BaaS)**. By bridging these platforms, the module will empower developers to build dynamic, serverless applications while leveraging Drupal’s powerful CMS capabilities.
-
-🚀 **Features & Goals:**  
-- ✅ Enabled **seamless login for over 100 users** by implementing secure **OAuth 2.0 authentication** between Appwrite and Drupal, integrating **GitHub and Google** flows to simplify cross-platform onboarding.
-- ✅ Improved **media management efficiency by 40%** by integrating **Appwrite’s storage bucket API** with Drupal’s media system, allowing **real-time upload, retrieval**, and scoped access control of user-generated files.
-- ✅ Reduced **data retrieval latency by 50%** by connecting **Appwrite’s document database** with Drupal, enabling **efficient storage and querying of structured content** and improving developer productivity.
-
-🔗 [GitHub Repo](https://github.com/riteshdavv/drupal-appwrite) | 🔥 [Project Details](https://summerofcode.withgoogle.com/programs/2025/projects/5QrB2MPf)
-
----
-
-
-## 📚 Learning & Research Interests  
-
-- Advanced **Backend Engineering** (Microservices, GraphQL, Serverless)  
-- **AI/ML Applications** in Web Development  
-- Optimizing web applications for **scalability and performance**  
-- **Blockchain Development** for secure applications  
-
----
-
-## 🔗 Connect With Me  
-
-📩 **Email:** [ritesh.davv@gmail.com](mailto:ritesh.davv@gmail.com)  
-💼 **LinkedIn:** [linkedin.com/in/riteshdavv](https://linkedin.com/in/riteshdavv) 
-
----
-
-⭐ **Thanks for stopping by! Feel free to connect with me or explore my repositories.** 🚀
+**Thanks for stopping by! Feel free to connect with me or explore my repositories.**
