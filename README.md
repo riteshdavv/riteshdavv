@@ -1,4 +1,4 @@
-# Ritesh Singh | GSoC'25 Contributor
+# Ritesh Kumar Singh | GSoC'25 Contributor
 
 ## **About Me**
 
