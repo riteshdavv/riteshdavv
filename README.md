@@ -9,6 +9,7 @@ I build scalable web applications, real-time AI/voice systems, and developer too
 - Focused on **TypeScript, Python, Distributed Queues, Real-Time WebRTC/WebSockets, and AI Agents**
 
 <p>
+  <a href="https://riteshsingh.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/-%F0%9F%8C%90_Portfolio-1E293B?style=flat-square"></a>
   <a href="https://linkedin.com/in/riteshdavv/"><img alt="LinkedIn" src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
   <a href="https://github.com/riteshdavv"><img alt="GitHub" src="https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white"></a>
   <a href="mailto:ritesh.davv@gmail.com"><img alt="Email" src="https://img.shields.io/badge/-Email-EA4335?style=flat-square&logo=gmail&logoColor=white"></a>
