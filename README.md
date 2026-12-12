@@ -18,7 +18,7 @@ I build scalable web applications, real-time AI/voice systems, and developer too
 
 ## 🏆 Open Source Experience
 
-### Google Summer of Code 2025 — Drupal Association (`May 2025 – Aug 2025`)
+### Google Summer of Code 2025 — Drupal Association (May 2025 – Aug 2025)
 **Appwrite Integration Module for Drupal** · [GitHub Repo](https://github.com/riteshdavv/drupal-appwrite) · [GSoC Archive](https://summerofcode.withgoogle.com/archive/2025/projects/5QrB2MPf) · [Project Report](https://gist.github.com/riteshdavv/a4530c8e44162db6a3e3ac64ab8c3b25)
 
 - Built a secure, extensible Drupal module bridging Drupal with **Appwrite** (open-source BaaS) for authentication, file storage, and document databases.
