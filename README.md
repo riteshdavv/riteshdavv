@@ -42,7 +42,7 @@ I build scalable web applications, real-time AI/voice systems, and developer too
 
 ---
 
-### 2. Voice-Enabled AI Recruitment System
+### 2. Recruit AI — Voice-Enabled AI Recruitment System
 [Live Demo](https://recruit-ai-system.vercel.app) · [Source Code](https://github.com/riteshdavv/ai-recruitment-system)
 
 > End-to-end hiring platform where recruiters create AI-run voice interviews and candidates complete them live in the browser.
